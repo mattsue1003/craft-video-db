@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>長幼手作影片庫</title>
+<meta name="claude:search" content="適合長者與孩童的手工藝教學影片資料庫，收錄 YouTube 長片與 Shorts，另有聖誕節手作特別版。可依作品分類、對象、難度、影片長度與材料篩選，用月曆挑每日一作，並收藏成活動清單。紅色聖誕工坊風格，有 3D 聖誕老人與小精靈插圖。Craft video library, Christmas crafts for kids and seniors.">
+<meta name="description" content="300 支適合長者與孩童的手作教學影片，另有聖誕節特別版。">
+<meta property="og:title" content="長幼手作影片庫"><meta property="og:description" content="300 支適合長者與孩童的手作教學影片，另有聖誕節特別版。"><meta property="og:type" content="website"><meta property="og:url" content="https://mattsue1003.github.io/craft-video-db/"><meta property="og:image" content="https://mattsue1003.github.io/craft-video-db/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg class="lights" aria-hidden="true" id="lights"></svg>
+<div class="wrap">
+<div class="shell">
+ <div class="hero"><img id="heroImg" alt="聖誕老人和小精靈在木工坊裡一起做手工" src="img/hero-craft.webp">
+  <div class="bar"><span class="pill w brand">手作工坊</span>
+   <div class="tabs" role="group" aria-label="選擇資料庫"><button id="tabC" data-view="craft">全年手作</button><button id="tabX" data-view="christmas">聖誕特別版</button></div>
+   <input class="find" id="q" type="search" placeholder="找作品或材料，例如 燈籠" aria-label="搜尋作品或材料"></div>
+  <div class="stick" id="stick"></div></div>
+ <div class="under"><div><h1 id="h1"></h1><p class="lead" id="lead"></p>
+   <div class="row"><button class="pill w" id="rand">幫我抽一個</button><button class="pill" id="mine">活動清單 <span id="mineN">0</span></button></div>
+   <div class="nums" id="nums"></div></div>
+  <div class="cal"><h2 id="calT"></h2><p id="calS"></p><div class="days" id="days"></div><button class="pick" id="pick"></button></div></div>
+</div>
+<section><h2>想做哪一種？</h2><div class="cats" id="cats"></div></section>
+<section id="list"><h2 id="listT"></h2>
+ <div class="tools">
+  <select id="fa" aria-label="對象"><option value="">對象不限</option><option value="E">適合長者</option><option value="K">適合孩童</option><option value="B">長幼一起做</option></select>
+  <select id="fl" aria-label="難度"><option value="">難度不限</option><option value="1">簡單</option><option value="2">中等</option><option value="3">需要協助</option></select>
+  <select id="ft" aria-label="長度"><option value="">長度不限</option><option value="s">直式短片</option><option value="a">3 分鐘內</option><option value="b">3 到 6 分鐘</option><option value="c">6 分鐘以上</option></select>
+  <select id="fm" aria-label="手邊材料"><option value="">材料不限</option></select>
+  <select id="fg" aria-label="影片標題語言"><option value="">語言不限</option><option>中文</option><option>英文</option><option>日文</option></select>
+  <button class="pill" id="clear">清除條件</button></div>
+ <div class="tip" id="tip" hidden></div><div class="grid" id="grid"></div><div class="more"><button class="pill w" id="more">再看更多</button></div></section>
+<footer><p>影片版權屬於各 YouTube 頻道，這裡只整理連結與帶領重點。</p><p>對象、難度和材料是依影片標題與縮圖整理的建議，帶活動前請先看完整支影片，再依長輩或孩子的手部力氣、視力與理解能力調整。</p><p id="chk"></p></footer>
+</div>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
