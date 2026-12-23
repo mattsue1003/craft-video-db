@@ -101,3 +101,5 @@ dialog::backdrop{background:rgba(60,5,14,.8)}
 .bulb{animation:tw 2.4s infinite alternate}.bulb:nth-child(2n){animation-delay:-1.2s}
 @keyframes tw{to{opacity:.45}}
 @media(prefers-reduced-motion:reduce){.bulb{animation:none}}
+
+.tip[hidden]{display:none}
